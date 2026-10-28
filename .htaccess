@@ -1,0 +1,21 @@
+RewriteEngine On
+
+# Force https + non-www
+RewriteCond %{HTTPS} off [OR]
+RewriteCond %{HTTP_HOST} ^www\. [NC]
+RewriteRule ^ https://skafosmenswellness.com%{REQUEST_URI} [L,R=301]
+
+# /index.html and /index -> /
+RewriteRule ^index(\.html)?$ / [L,R=301]
+
+# /page.html -> /page (skip components fetched by JS and the Google verification file)
+RewriteCond %{THE_REQUEST} \s/+([^?\s]+)\.html[\s?]
+RewriteCond %{REQUEST_URI} !^/(header|footer|hero-form|googlee[0-9a-f]+)\.html$
+RewriteRule ^(.+)\.html$ /$1 [L,R=301]
+
+# Serve /page from page.html
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME}.html -f
+RewriteRule ^(.+?)/?$ $1.html [L]
+
+DirectoryIndex index.html
