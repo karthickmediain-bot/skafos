@@ -56,6 +56,35 @@
         if (typeof window.gtag === 'function') window.gtag('event', name, data);
     }
 
+    /* Google Ads "Click to call" conversion. */
+    var ADS_ID = 'AW-18630923617';
+    window.dataLayer = window.dataLayer || [];
+    if (typeof window.gtag !== 'function') {
+        /* Page has no Google tag of its own, so load it here. */
+        window.gtag = function () { window.dataLayer.push(arguments); };
+        window.gtag('js', new Date());
+        var tag = document.createElement('script');
+        tag.async = true;
+        tag.src = 'https://www.googletagmanager.com/gtag/js?id=' + ADS_ID;
+        document.head.appendChild(tag);
+    }
+    window.gtag('config', ADS_ID);
+
+    window.gtag_report_conversion = function (url) {
+        var callback = function () {
+            if (typeof (url) != 'undefined') {
+                window.location = url;
+            }
+        };
+        window.gtag('event', 'conversion', {
+            'send_to': ADS_ID + '/G6wnCJKfpM4dEOGq9bNF',
+            'value': 1.0,
+            'currency': 'INR',
+            'event_callback': callback
+        });
+        return false;
+    };
+
     window.SkafosTracking = { getAttribution: getAttribution, leadSource: leadSource, track: track };
     getAttribution();
 
@@ -68,6 +97,8 @@
             track('whatsapp_click', { link_text: (a.textContent || '').trim().slice(0, 60) });
         } else if (href.indexOf('tel:') === 0) {
             track('call_click', { link_text: (a.textContent || '').trim().slice(0, 60) });
+            /* No url passed: the tel: link opens the dialler itself, even if Google is blocked. */
+            window.gtag_report_conversion();
         }
     });
 })();
