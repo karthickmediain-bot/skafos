@@ -1,0 +1,6 @@
+# Hold live passwords and tokens: never commit
+api/mail.php
+api/mail-config.php
+api/mailer.php
+
+*.zip
