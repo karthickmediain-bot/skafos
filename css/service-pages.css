@@ -3084,3 +3084,17 @@ Responsive
 		font-size: 15px;
 	}
 }
+
+/* Inline text links */
+.inline-link{
+	color: var(--accent-color);
+	font-weight: 600;
+	text-decoration: underline;
+	text-underline-offset: 3px;
+}
+
+.inline-link:hover,
+.inline-link:focus{
+	color: var(--primary-color);
+	text-decoration: underline;
+}

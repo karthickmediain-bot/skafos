@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" font-family="Arial, sans-serif" role="img" aria-label="Diagram comparing a normal prostate with an enlarged prostate pressing on the urethra">
+  <rect width="800" height="600" rx="28" fill="#f4faf9"/>
+  <g text-anchor="middle" fill="#0c2748" font-size="30" font-weight="700">
+    <text x="210" y="70">Normal</text>
+    <text x="590" y="70">Enlarged</text>
+  </g>
+  <path d="M400 110V500" stroke="#cfe0de" stroke-width="2" stroke-dasharray="6 8"/>
+
+  <!-- normal -->
+  <path d="M210 110C295 110 330 165 320 225C310 290 250 300 228 318H192C170 300 110 290 100 225C90 165 125 110 210 110Z" fill="#ffe9a8" stroke="#d9a93a" stroke-width="5"/>
+  <ellipse cx="210" cy="362" rx="62" ry="46" fill="#9fd8cc" stroke="#0f766e" stroke-width="5"/>
+  <path d="M199 312V495H221V312Z" fill="#ffe9a8"/>
+  <path d="M197 314V495M223 314V495" stroke="#d9a93a" stroke-width="4" fill="none"/>
+
+  <!-- enlarged: bladder pushed up, tube squeezed -->
+  <path d="M590 100C680 100 715 150 704 205C694 262 632 262 608 282H572C548 262 486 262 476 205C465 150 500 100 590 100Z" fill="#ffe9a8" stroke="#d9a93a" stroke-width="10"/>
+  <ellipse cx="590" cy="360" rx="112" ry="90" fill="#9fd8cc" stroke="#0f766e" stroke-width="5"/>
+  <path d="M579 280C581 320 588 330 588 360C588 392 580 405 579 450V495H601V450C600 405 592 392 592 360C592 330 599 320 601 280Z" fill="#ffe9a8" stroke="#d9a93a" stroke-width="4"/>
+  <g stroke="#b4472f" stroke-width="5" fill="none" stroke-linecap="round">
+    <path d="M530 360H568M556 348L570 360L556 372"/>
+    <path d="M650 360H612M624 348L610 360L624 372"/>
+  </g>
+
+  <g fill="#0c2748" font-size="22">
+    <g stroke="#5d7573" stroke-width="2">
+      <path d="M135 165H100"/><path d="M165 375H115"/><path d="M222 465H292"/>
+      <path d="M670 165H710"/><path d="M668 395L710 420"/><path d="M601 478H650"/>
+    </g>
+    <text x="12" y="172">Bladder</text>
+    <text x="22" y="382">Prostate</text>
+    <text x="296" y="472">Urethra</text>
+    <text x="714" y="172">Bladder</text>
+    <text x="704" y="440">Prostate</text>
+    <text x="656" y="485">Urethra</text>
+  </g>
+  <text x="400" y="568" text-anchor="middle" font-size="20" fill="#5d7573">Simplified illustration, not to scale</text>
+</svg>

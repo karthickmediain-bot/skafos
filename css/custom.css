@@ -6748,3 +6748,148 @@ header.main-header .header-sticky.active{
 		font-size: 15px;
 	}
 }
+
+/* Inline text links */
+.inline-link{
+	color: var(--accent-color);
+	font-weight: 600;
+	text-decoration: underline;
+	text-underline-offset: 3px;
+}
+
+.inline-link:hover,
+.inline-link:focus{
+	color: var(--primary-color);
+	text-decoration: underline;
+}
+
+/* Doctor card */
+.doctor-section{
+	padding: 60px 0 0;
+}
+
+.doctor-card{
+	max-width: 980px;
+	margin: 0 auto;
+	padding: 40px;
+	text-align: center;
+	background: var(--white-color);
+	border: 1px solid var(--dark-divider-color);
+	border-radius: 20px;
+}
+
+.section-title.doctor-card h2{
+	font-size: 36px;
+}
+
+.section-title.doctor-card p{
+	max-width: 720px;
+	margin: 16px auto 0;
+}
+
+.section-title.doctor-card h2 small.doctor-card-role{
+	display: block;
+	line-height: 1.4em;
+	margin-top: 10px;
+	font-family: var(--accent-font);
+	font-size: 18px;
+	font-weight: 600;
+	color: var(--primary-color);
+}
+
+.doctor-card .btn-default{
+	margin-top: 26px;
+}
+
+/* Urology and andrology cards */
+.care-section{
+	padding: 80px 0;
+	background: #f6f9fb;
+}
+
+.care-card{
+	height: 100%;
+	padding: 36px;
+	background: var(--white-color);
+	border: 1px solid var(--dark-divider-color);
+	border-radius: 20px;
+}
+
+.care-card-head{
+	display: flex;
+	align-items: center;
+	gap: 16px;
+	margin-bottom: 20px;
+}
+
+.care-card-icon{
+	flex: 0 0 auto;
+	width: 56px;
+	height: 56px;
+	border-radius: 50%;
+	background: var(--accent-color);
+	color: var(--white-color);
+	font-size: 22px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.care-card h2{
+	font-size: 28px;
+	line-height: 1.25em;
+	margin: 0;
+}
+
+.care-list{
+	list-style: none;
+	padding: 0;
+	margin: 0 0 20px;
+}
+
+.care-list li{
+	position: relative;
+	padding: 14px 0 14px 30px;
+	line-height: 1.6;
+	border-bottom: 1px solid var(--dark-divider-color);
+}
+
+.care-list li::before{
+	content: "\f058";
+	font-family: "Font Awesome 6 Free";
+	font-weight: 900;
+	position: absolute;
+	left: 0;
+	top: 14px;
+	color: var(--accent-color);
+}
+
+.care-list li strong{
+	color: var(--primary-color);
+}
+
+.care-card p.care-card-note{
+	margin: 0;
+}
+
+@media (max-width: 767px){
+	.doctor-card{
+		padding: 28px 20px;
+	}
+
+	.section-title.doctor-card h2{
+		font-size: 28px;
+	}
+
+	.care-section{
+		padding: 50px 0;
+	}
+
+	.care-card{
+		padding: 24px 20px;
+	}
+
+	.care-card h2{
+		font-size: 23px;
+	}
+}
